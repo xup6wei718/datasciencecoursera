@@ -1,0 +1,17 @@
+# Google API 相關
+google-api-python-client==2.111.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+gspread==6.0.0
+
+# Telegram Bot
+python-telegram-bot==20.7
+
+# 時間處理
+pytz==2024.1
+
+# 環境變數管理
+python-dotenv==1.0.0
+
+# 日誌相關 (標準庫已包含 logging，此為增強功能)
+colorlog==6.8.0
